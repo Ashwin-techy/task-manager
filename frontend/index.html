@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Task Manager | Ashwin</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- AUTH SCREEN -->
+    <div class="container" id="authContainer">
+        <h1 id="authTitle">Login</h1>
+
+        <div class="auth-form">
+            <input type="text" id="authUsername" placeholder="Username">
+            <input type="password" id="authPassword" placeholder="Password">
+            <button id="authSubmitBtn">Login</button>
+            <p id="authError" class="error"></p>
+            <p class="switch-text">
+                <span id="switchText">Don't have an account?</span>
+                <a href="#" id="switchLink">Sign up</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- TASK MANAGER (hidden until logged in) -->
+    <div class="container hidden" id="appContainer">
+        <div class="app-header">
+            <h1>My Tasks</h1>
+            <button id="logoutBtn">Logout</button>
+        </div>
+
+        <div class="add-task">
+            <input type="text" id="taskInput" placeholder="Enter a new task...">
+            <button id="addBtn">Add Task</button>
+        </div>
+
+        <ul id="taskList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
